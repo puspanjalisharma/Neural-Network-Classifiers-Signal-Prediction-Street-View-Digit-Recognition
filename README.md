@@ -1,0 +1,2 @@
+# Neural-Network-Classifiers-Signal-Prediction-Street-View-Digit-Recognition
+This repository contains two end-to-end Neural Network projects focused on classification problems in different domains:  Signal Quality Prediction (Tabular Data)  SVHN Digit Classification (Image Data)  Both projects demonstrate data preprocessing, model building, evaluation, and performance improvement using deep learning techniques.
